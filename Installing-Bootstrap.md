@@ -1,5 +1,5 @@
 # Installing/Updating Bootstrap
-* My potentially dumb way without additional dependencies*
+*My potentially dumb way without additional dependencies*
 
 ### [Step 1: Download newest bootstrap](http://getbootstrap.com/getting-started/)
 
